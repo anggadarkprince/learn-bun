@@ -1,0 +1,25 @@
+{
+  "name": "learn-bun",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/express": "^5.0.3",
+    "@types/react": "^19.2.0",
+    "prisma": "^6.16.3"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.16.3",
+    "express": "^5.1.0",
+    "react": "^19.2.0",
+    "winston": "^3.18.3",
+    "zod": "^4.1.11"
+  },
+  "workspaces": [
+    "packages/*"
+  ]
+}
